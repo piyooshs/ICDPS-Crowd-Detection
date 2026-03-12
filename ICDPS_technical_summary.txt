@@ -1,0 +1,68 @@
+ICDPS – Technical Overview (Short Notes)
+
+Project: Intelligent Crowd Density Prediction System (ICDPS)
+
+  --------------------------------------------------
+  1. Programming Language Python is used to
+  implement the system because it has strong
+  libraries for computer vision and AI.
+  --------------------------------------------------
+  2. Computer Vision The system uses computer vision
+  to analyze video frames from the webcam and detect
+  humans automatically.
+
+  --------------------------------------------------
+
+3.  OpenCV OpenCV (Open Source Computer Vision Library) is used to:
+
+• Access the webcam • Capture video frames • Draw bounding boxes around
+detected people • Display the video window
+
+  --------------------------------------------------
+  4. YOLOv8 Object Detection Model
+  --------------------------------------------------
+  5. Real-Time Video Processing
+
+  The program runs a continuous loop that:
+
+  1. Captures a frame from the webcam 2. Sends the
+  frame to the YOLOv8 model 3. Detects humans 4.
+  Counts number of people 5. Displays results on the
+  screen
+
+  This loop runs many times per second.
+  --------------------------------------------------
+
+6.  Crowd Density Calculation
+
+Crowd density is estimated by counting the number of people detected in
+each frame.
+
+Example logic:
+
+Low Crowd : 1 – 5 people Medium Crowd : 6 – 10 people High Crowd : 11 –
+20 people Critical Crowd : > 20 people
+
+  --------------------------------------------------
+  7. Alert System
+  --------------------------------------------------
+  8. Hardware Used
+
+  • Laptop / PC • Built‑in webcam • CPU / GPU for
+  running the model
+  --------------------------------------------------
+
+9.  Applications
+
+• Festival crowd monitoring • Temple crowd control • Railway stations •
+Stadium safety monitoring • Smart city surveillance
+
+  --------------------------------------------------
+  10. Future Improvements
+
+  • Heatmap-based crowd density • Crowd flow
+  prediction • Integration with CCTV systems •
+  Automatic emergency alerts to authorities
+  --------------------------------------------------
+
+System Type: AI + Computer Vision Based Crowd Monitoring Prototype
