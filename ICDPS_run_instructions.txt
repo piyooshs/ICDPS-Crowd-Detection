@@ -1,0 +1,72 @@
+ICDPS Crowd Detection – How to Run on Another Computer
+
+1.  Install Python Download and install Python from:
+    https://www.python.org/downloads/
+
+During installation make sure to check: [ ] Add Python to PATH
+
+------------------------------------------------------------------------
+
+2.  Open Command Prompt
+
+Press: Windows Key + R Type: cmd Press Enter
+
+------------------------------------------------------------------------
+
+3.  Install Required Libraries
+
+Run this command:
+
+python -m pip install opencv-python ultralytics
+
+------------------------------------------------------------------------
+
+4.  Copy the Project File
+
+Copy the file: crowd_detection.py
+
+Place it in any folder on the computer.
+
+Example: Desktop or Documents
+
+------------------------------------------------------------------------
+
+5.  Navigate to the Folder
+
+In Command Prompt type:
+
+cd Desktop
+
+(or the folder where the file is saved)
+
+------------------------------------------------------------------------
+
+6.  Run the Program
+
+Type:
+
+python crowd_detection.py
+
+------------------------------------------------------------------------
+
+7.  What Happens
+
+• The webcam opens. • The system detects people in real-time. • Crowd
+density is calculated. • If people exceed the critical limit, an alert
+appears.
+
+------------------------------------------------------------------------
+
+8.  Stop the Program
+
+Press:
+
+Q (inside the video window)
+
+or
+
+CTRL + C in the command prompt.
+
+------------------------------------------------------------------------
+
+Project: Intelligent Crowd Density Prediction System (ICDPS)
